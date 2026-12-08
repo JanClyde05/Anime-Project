@@ -80,6 +80,12 @@ Details and the install plan are in `PIPELINE_NEW_PC.md`.
 
 Each step needs the author's approval before the next starts. Details in `03_anime/PRODUCTION_PROCESS.md`. The author chose to follow the real production path, stage by stage: `03_anime/HOW_ANIME_IS_MADE.md`.
 
+**Current goal, set by the author: a trailer.** The whole storyline comes first, so the trailer can show scenes from all of it.
+
+- `01_story/STORYLINE.md`: the complete storyline, four arcs to the ending. Draft 1, waiting for the author's approval.
+- `03_anime/trailer/TRAILER_PLAN.md`: what the author's reference trailers show, the trailer's shape, a list of 22 cuts, and what has to be designed before each can be made.
+- The author's reason for approving the eyes close-up: it looks like the finished frame of an anime scene. Every cut is held to that.
+
 0. **Storyboard of the Prologue.** Draft 1 is written: 13 cuts, 57 seconds, in `03_anime/prologue/storyboard.json` and `03_anime/prologue/STORYBOARD.md`. The drawn sheets are in `_work/drafts/storyboard/` on the desktop. Waiting for the author's approval or corrections.
 1. Character model sheet, multi-angle, to the standard of the approved close-up. A candidate is in `_work/drafts/hiyugo_turnaround_candidate.png` on the desktop, waiting for the author's answer.
 2. Train a character model on the approved sheet, so every drawing of Hiyugo comes from one source.

@@ -18,6 +18,8 @@ Stage 1 is planned and the style research is done. No story rewrite and no chara
 | `PIPELINE_NEW_PC.md` | Tooling plan for the RTX 5060 Ti PC |
 | `00_source/` | The original WebNovel chapter as clean text, and `REFERENCES.md`, the list of the author's style references |
 | `01_story/STORY_PLAN.md` | Analysis of the original and the optimisation plan: fixes, power system, cast, outline |
+| `01_story/STORYLINE.md` | The whole storyline in four arcs, to the ending (draft, waiting for approval) |
+| `03_anime/trailer/TRAILER_PLAN.md` | The trailer: what the reference trailers do, its shape, the cut list, what must be designed first |
 | `02_manga/CHARACTER_DESIGN.md` | Style rules read from the references, Hiyugo's design spec, palettes |
 | `02_manga/PAGE_01_PLAN.md` | Page 1 layout, panel-by-panel direction, dialogue (EN/JP), SFX, prompt drafts |
 | `02_manga/MANGA_PATTERNS.md` | How shonen action pages are built (from Yuki Tabata's lessons and the reference pages), and page 1 checked against it |
