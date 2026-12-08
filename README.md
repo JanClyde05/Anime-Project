@@ -25,6 +25,8 @@ Stage 1 is planned and the style research is done. No story rewrite and no chara
 | `03_anime/ANIME_PLAN.md` | Stage 2 plan: scope, pipeline, shot list for the Prologue |
 | `03_anime/ANIMATION_PATTERNS.md` | How Demon Slayer is animated (staff interviews and frame-by-frame measurements), the rules taken from it, the house rules (pure 2D, consistency) and this story's own effect |
 | `03_anime/PRODUCTION_PROCESS.md` | How studios plan and stay consistent, what went wrong in the first attempt, and the approval gates |
+| `03_anime/HOW_ANIME_IS_MADE.md` | The real production stages, what a cut is made of layer by layer, and the same path for this project |
+| `03_anime/prologue/` | The Prologue's storyboard: the cut list, the table made from it, and the script that draws the sheets |
 | `02_manga/approved/` | Pictures the author has approved. They set the standard. |
 | `03_anime/sets/` | Locations written down as one design each, so every shot agrees |
 | `tools/comfy.py` | Drives the local image generator |

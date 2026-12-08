@@ -41,6 +41,7 @@ Last updated: 2026-12-08, session 2, on the desktop (the RTX 5060 Ti PC). Sessio
 9. Installed the image tools in `_tools/` inside the project: ComfyUI, PyTorch for the graphics card, the Animagine XL 4.0 model and a ControlNet model. One picture takes about 11 seconds.
 10. Made a first character sheet, key art and manga page 1. The author approved one picture, the eyes close-up, and rejected the page.
 11. Researched how studios plan, keep characters on-model and paint backgrounds, including the author's reference, Makoto Shinkai's films: `03_anime/PRODUCTION_PROCESS.md`. Measured twelve quiet acting clips as well.
+13. Researched how anime is really produced, stage by stage (`03_anime/HOW_ANIME_IS_MADE.md`), and wrote the first document of that path, the storyboard of the Prologue.
 12. Wrote the containment hall down as one set design (`03_anime/sets/containment_hall.py`) so that every shot's background is drawn from the same place, and tools for character layers (`03_anime/tools/cel.py`).
 
 ## Not done
@@ -77,8 +78,9 @@ Details and the install plan are in `PIPELINE_NEW_PC.md`.
 
 ## Next steps, in order
 
-Each step needs the author's approval before the next starts. Details in `03_anime/PRODUCTION_PROCESS.md`.
+Each step needs the author's approval before the next starts. Details in `03_anime/PRODUCTION_PROCESS.md`. The author chose to follow the real production path, stage by stage: `03_anime/HOW_ANIME_IS_MADE.md`.
 
+0. **Storyboard of the Prologue.** Draft 1 is written: 13 cuts, 57 seconds, in `03_anime/prologue/storyboard.json` and `03_anime/prologue/STORYBOARD.md`. The drawn sheets are in `_work/drafts/storyboard/` on the desktop. Waiting for the author's approval or corrections.
 1. Character model sheet, multi-angle, to the standard of the approved close-up. A candidate is in `_work/drafts/hiyugo_turnaround_candidate.png` on the desktop, waiting for the author's answer.
 2. Train a character model on the approved sheet, so every drawing of Hiyugo comes from one source.
 3. Background art direction: one hero background of the containment hall, lit by the rules taken from Makoto Shinkai's films. Then the art boards.

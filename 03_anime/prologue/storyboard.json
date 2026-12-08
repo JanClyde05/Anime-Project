@@ -1,0 +1,85 @@
+{
+  "title": "Dark Matter: The Magic of Science / Prologue",
+  "frames_per_second": 24,
+  "status": "draft 1, waiting for the author's approval",
+  "cuts": [
+    {
+      "cut": "C001", "time": "7+00", "picture": "hall_wide", "camera": "T.U",
+      "action": "The containment hall, wide, low angle. Hiyugo is small in the foreground, seen from behind. Slow track-up toward the column for the whole cut. The cells drift in the column on threes. He does not move.",
+      "dialogue": ["N (Hiyugo): 西暦3031年。", "N: 五年前、人類は星々の狭間の闇で“それ”を見つけた。", "SE: low hum ブゥゥゥン"],
+      "layers": "BG hall (blue) / A Hiyugo, back (hold) / B cells (threes) / light: dust in the air"
+    },
+    {
+      "cut": "C002", "time": "5+00", "picture": "column_close", "camera": "FIX",
+      "action": "The column, closer, looking up. The cells turn in a double helix. A pulse of light climbs the glass once.",
+      "dialogue": ["N: 命令ひとつで何でも叶える――銀河の“生きた細胞”。"],
+      "layers": "BG column / A cells (threes) / light: glow on the glass"
+    },
+    {
+      "cut": "C003", "time": "6+12", "picture": "hiyugo_bust", "camera": "FIX",
+      "action": "Hiyugo, bust, three-quarter view, facing screen left, looking up at the cells. Consoles out of focus behind him. One blink at 1+00. Mouth moves on threes while he speaks.",
+      "dialogue": ["Hiyugo: 光も、熱も、重力さえも。", "正しい命令(コマンド)さえ与えれば、全部書き換えてしまう。"],
+      "layers": "BG console wall (out of focus) / A body (hold) / B eyes (3 drawings) / C mouth (3 shapes) / light: cyan rim from the column"
+    },
+    {
+      "cut": "C004", "time": "2+12", "picture": "cells_insert", "camera": "FIX",
+      "action": "Insert. Three cells, close. They swing toward us as if they were listening: two drawings on twos, then hold.",
+      "dialogue": ["SE: a soft crackle"],
+      "layers": "BG flat dark blue / A cells"
+    },
+    {
+      "cut": "C005", "time": "5+12", "picture": "hiyugo_face", "camera": "T.U",
+      "action": "Hiyugo, closer, same angle. Very slow track-up. A small smile grows: two key drawings.",
+      "dialogue": ["Hiyugo: これは物質なんかじゃない……", "まだ数式にできていないだけの、“魔法”だ。"],
+      "layers": "BG as C003 / A face / B eyes / C mouth"
+    },
+    {
+      "cut": "C006", "time": "3+12", "picture": "alarm", "camera": "FIX + shake",
+      "action": "Hard cut to red. The same hall under the alarm, with the warning projected in front of the column. Screen shake for 6 frames at the cut. The warning blinks on sixes.",
+      "dialogue": ["SE: ビーッ ビーッ", "Loudspeaker: 警告。第三原子炉内部に暗黒物質細胞(ダークマター・セル)を検知。"],
+      "layers": "BG hall (red) / FX warning projection"
+    },
+    {
+      "cut": "C007", "time": "3+12", "picture": "hall_wide_alarm", "camera": "FIX",
+      "action": "The wide view of C001 again, now red (the same background layout, reused). Staff run out screen left as silhouettes, on twos. Hiyugo stays where he is.",
+      "dialogue": ["Loudspeaker: 全職員は直ちに退避してください。", "Off-screen: ヒユゴ！何してる、逃げろ！！"],
+      "layers": "BG hall (red), layout of C001 / A Hiyugo, back (hold) / B runners (silhouettes)"
+    },
+    {
+      "cut": "C008", "time": "4+12", "picture": "eyes", "camera": "T.U (slight)",
+      "action": "Extreme close-up of his eyes: the approved picture. Red and cyan light alternate across his face on sixes. The last 1+00 is completely still.",
+      "dialogue": ["Hiyugo (thought): ……細胞が、外に？", "じゃあ――あの中で、“何”を命令された？", "SE: alarm muffled, a heartbeat rising"],
+      "layers": "A face (hold) / light: red pass and cyan pass, alternating"
+    },
+    {
+      "cut": "C009", "time": "2+12", "picture": "explosion", "camera": "shake",
+      "action": "One black frame. White fills the screen for 4 frames. Then burst drawings in white and orange on twos, with debris in silhouette.",
+      "dialogue": ["Silence for 12 frames.", "SE: ドォォォン"],
+      "layers": "FX only"
+    },
+    {
+      "cut": "C010", "time": "3+12", "picture": "black_point", "camera": "FIX",
+      "action": "Black. A single violet point. It pulses twice, like a heartbeat.",
+      "dialogue": ["N: あの日、僕は死んだ。", "SE: ドクン"],
+      "layers": "FX: the point"
+    },
+    {
+      "cut": "C011", "time": "4+00", "picture": "ruin", "camera": "FIX",
+      "action": "The ruin of the hall, low angle toward the broken column. His hand lies in the rubble in the foreground. Cells stream across the floor toward it, on twos.",
+      "dialogue": ["N: そして闇は、どんな機械も下したことのない命令に従った――", "SE: ズズズ"],
+      "layers": "BG ruin (violet) / A hand (hold) / B cells (twos)"
+    },
+    {
+      "cut": "C012", "time": "5+00", "picture": "hiyugo_after", "camera": "FIX",
+      "action": "Hiyugo, bust, from the front, eyes closed, dark hair. Hold 1+00. A flat violet flood for 4 frames; under it the hair turns white. The eyes open, violet into crimson, and glow. Hold.",
+      "dialogue": ["Large lettering: 生きろ。", "SE: バチバチ"],
+      "layers": "BG ruin (out of focus) / A body / B hair (dark, then white) / C eyes (closed, open) / FX command effect, cells"
+    },
+    {
+      "cut": "C013", "time": "4+00", "picture": "title", "camera": "FIX",
+      "action": "Black. The title forms out of cells, then holds.",
+      "dialogue": ["N: ――科学が、魔法になった日。", "Music: one hit, then silence"],
+      "layers": "FX: title"
+    }
+  ]
+}
