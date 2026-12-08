@@ -1,6 +1,6 @@
 # The whole storyline: Dark Matter: The Magic of Science
 
-Status: draft 1, written in session 2 (2026-12-08) at the author's request, so that a trailer can show scenes from the whole story. It needs the author's approval. It keeps everything in the original chapter, adopts the proposals in `01_story/STORY_PLAN.md` (the command principle, NOX, Mio, the surveyor), and carries them to an ending. Names other than Hiyugo's are still working names.
+Status: draft 2, written in session 2 (2026-12-08) at the author's request, so that a trailer can show scenes from the whole story. It needs the author's approval. It keeps everything in the original chapter, adopts the proposals in `01_story/STORY_PLAN.md` (the command principle, NOX, Mio, the surveyor), and carries them to an ending. Names other than Hiyugo's are still working names.
 
 ## In one line
 
@@ -9,6 +9,16 @@ A boy genius dies studying cells that obey any command. They rebuild him, and no
 ## What the story is about
 
 The cells are never good or evil. They do exactly what they are told, so the danger is always the command. The question that runs through all four arcs is: who is commanding whom?
+
+## The goal and the enemy
+
+Added after the author's note that draft 1 had no goal and nobody to fight.
+
+- **The goal.** The rebirth has a price. Every command lets the cells take more of Hiyugo's nerves, and by NOX's count he has about one year before nothing of him is left. The only release is where the cells came from. So he has one year to recover the seven core cells that the blast scattered, each of them inside a host, and carry them back to the place of first contact. Recover the seven, reach the dark, stay himself.
+- **The clock.** The black marks on his face spread a little further in every arc. When they reach his other eye, he is gone.
+- **Who he fights, week to week: Runaways** (暴走体). Hosts whose command has eaten them. Each one is a fight he can only win with the right piece of science.
+- **The human enemy: Director Shion Kurogane** of the Helios Consortium. She wants the seven cores for the Master Command, a broadcast that would make every cell on Earth obey Helios. Her enforcers are **the Choir**, hosts in collars, led by Kaito.
+- **The enemy behind it all: Amagi**, and what speaks through him.
 
 ## The people
 
@@ -19,7 +29,7 @@ The cells are never good or evil. They do exactly what they are told, so the dan
 | **Mio Kirishima**, 16 | To make up for leaving him behind. | From guilt to being the one person allowed to tell him to stop. |
 | **Kaito Arashi**, 17 | Nothing he is allowed to say. The consortium's first made-to-order host, commanded through a machine collar. | Hiyugo's mirror: a host who never got to choose. He gets to choose. |
 | **Dr. Renji Amagi**, 40s | To take humanity to what he heard in the dark. The surveyor who made first contact, and Hiyugo's mentor. | The man Hiyugo trusted most turns out to have arranged his death. |
-| **The Helios Consortium** | A host, and then a universe, that obeys it. | |
+| **Director Shion Kurogane** | The seven cores, and with them one command that every cell obeys. Head of the Helios Consortium. | She never becomes a host. She wants to hold the collar. |
 | **The Living Galaxy** | Unknown, until it speaks. | |
 
 ## Arc 1: The Day Science Became Magic

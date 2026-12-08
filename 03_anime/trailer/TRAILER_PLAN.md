@@ -10,8 +10,18 @@ The author's four links were checked through the still previews YouTube publishe
 | --- | --- |
 | Mobile Suit Gundam RG XARX-ZERO, teaser (88 s) | Logos, then wide shots that set the world. Short text cards between scenes carry the premise. The cast is introduced one face at a time. Then fast action, staff names, the hero reveal, and the title last. |
 | Suzume, official trailer 2 (154 s) | A calm opening on the heroine and wide, bright scenery. Then the mystery, the threat in the sky, the journey as a montage, flashes of the climax, and the title with the date. Almost every shot has a visible light source and a detailed background. |
+| Pokémon: Wild Card, teaser (50 s) | One object coming slowly out of the dark for a third of the running time, one white flash, a glimpse of a figure, glowing eyes on black, then the logo. A teaser can be this simple. |
 | "How I Animate a Scene from Beginning to End" (animator Dong Chang) | Small rough pose sketches, a layout frame, a head built from a circle and cross lines, the drawing tightened in passes, a hand-filled time sheet, clean lines, then colour. |
 | "How to Actually Make an Anime" | Staff numbers and years of work, and the stages in order: storyboard, layout, key animation, 2D animation. |
+
+Two of them were then downloaded and measured frame by frame with `03_anime/tools/frame_study.py`:
+
+| Trailer | Shots | Median shot | Shortest | Longest |
+| --- | --- | --- | --- | --- |
+| Gundam teaser, 88 s | 54 | 0.9 s | 0.17 s | 12.5 s |
+| Suzume trailer 2, 154 s | 102 | 1.0 s | 0.21 s | 4.0 s |
+
+A trailer cuts about once a second, with a few long holds. The cut list below is slower than that; once the scenes exist, most cuts should be split into two or three shorter ones.
 
 Both trailers finish their pictures the way the approved close-up is finished: drawn characters with designed shadows, coloured light, and a painted background. That is the standard for every cut below.
 

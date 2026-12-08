@@ -36,6 +36,17 @@ From a search summary of CGWORLD's features on Weathering with You and Suzume. T
 
 For our laboratory this means: choose where the light comes from before painting, let the glass column, the polished floor and the metal ribs reflect it, colour the shadows, and put light in the air.
 
+## How a multi-angle character sheet is made
+
+From a search summary of tutorials for working designers (Clip Studio's Art Rocket and others); the pages have not been read in full.
+
+- The front view is drawn first, in a neutral pose.
+- **Horizontal guide lines are ruled across the whole sheet** at the top of the head, the eyes, the chin, the shoulders, the waist, the knees and the ankles. Every other view (three-quarter, side, back) is drawn between the same lines, so all features sit at the same heights.
+- Proportion is fixed in head-heights.
+- The head is built from a sphere with a centre line and an eye line, as in Dong Chang's video.
+- The sheet also carries an expression chart, hands, a height comparison with other characters, and written notes on anything easy to get wrong, such as which side a hair parting or a mark is on.
+- The colour sheet gives a base, a shadow and a highlight tone for every part.
+
 ## What went wrong in the first attempt
 
 1. A page was built before the character and the backgrounds were approved.

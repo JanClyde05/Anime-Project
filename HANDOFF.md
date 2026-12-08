@@ -84,6 +84,8 @@ Each step needs the author's approval before the next starts. Details in `03_ani
 
 - `01_story/STORYLINE.md`: the complete storyline, four arcs to the ending. Draft 1, waiting for the author's approval.
 - `03_anime/trailer/TRAILER_PLAN.md`: what the author's reference trailers show, the trailer's shape, a list of 22 cuts, and what has to be designed before each can be made.
+- The author said the storyline is OK but lacked a goal and an enemy; draft 2 adds both. The author also asked for the reference videos to be downloaded and studied, and for decisions to be made by the assistant's judgement.
+- A sample of one cut taken through every stage (draft, line, colour, background, layers, finished frame) is in `_work/drafts/stages_sample_hiyugo_close.png` on the desktop, waiting for the author's reaction.
 - The author's reason for approving the eyes close-up: it looks like the finished frame of an anime scene. Every cut is held to that.
 
 0. **Storyboard of the Prologue.** Draft 1 is written: 13 cuts, 57 seconds, in `03_anime/prologue/storyboard.json` and `03_anime/prologue/STORYBOARD.md`. The drawn sheets are in `_work/drafts/storyboard/` on the desktop. Waiting for the author's approval or corrections.
