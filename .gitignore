@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Operating system and editors
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Scratch work
+_work/
+_tmp/
+_cache/
+
+# Downloaded model weights stay out of git
+models/
+*.safetensors
+*.ckpt
+*.gguf
+*.pth
+*.onnx
+
+# Other people's copyrighted material: kept on the author's PCs, not published
+# (the GitHub repository is public). See 00_source/REFERENCES.md.
+00_source/references/
+00_source/webnovel_chapter1_raw.html
