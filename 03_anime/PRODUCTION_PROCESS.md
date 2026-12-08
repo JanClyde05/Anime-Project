@@ -36,6 +36,25 @@ From a search summary of CGWORLD's features on Weathering with You and Suzume. T
 
 For our laboratory this means: choose where the light comes from before painting, let the glass column, the polished floor and the metal ribs reflect it, colour the shadows, and put light in the air.
 
+## What an anime background measures like
+
+Measured on 295 frames of the Suzume trailer (title cards and black frames left out), against our first set of hall backgrounds:
+
+| | Dark | Mid-tone | Light | Average saturation |
+| --- | --- | --- | --- | --- |
+| Suzume trailer, median frame | 7% | 48% | 29% | 0.25 |
+| Our first hall backgrounds | 52% to 72% | 14% to 37% | 8% to 14% | 0.69 to 0.92 |
+| Hall background, second version | 0% | 49% | 51% | 0.11 |
+
+The first backgrounds were mostly black and about three times too saturated: neon, not paint. Real backgrounds live in the mid-tones, with moderate colour, and keep strong colour for accents. Rules for every background from now on:
+
+- Most of the picture is mid-tone. Dark stays under about a tenth of the frame unless the scene is at night.
+- Average saturation near 0.25. Surfaces are neutral; colour comes from the light.
+- Every background of one location is painted from the same set design and the same palette, so scenes agree.
+- Each finished background is measured against these numbers before it is shown.
+
+The second version is in the right range but still too pale and plain. It needs coloured shadows and a warm accent.
+
 ## How a multi-angle character sheet is made
 
 From a search summary of tutorials for working designers (Clip Studio's Art Rocket and others); the pages have not been read in full.

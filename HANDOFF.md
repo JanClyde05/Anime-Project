@@ -5,6 +5,8 @@ Last updated: 2026-12-08, session 2, on the desktop (the RTX 5060 Ti PC). Sessio
 ## Where things stand
 
 - **Approved by the author: one picture.** `02_manga/approved/hiyugo_eyes_close_up.png`, the close-up of Hiyugo's eyes. It is the standard for how the character is drawn.
+- **Also accepted, with a condition:** `02_manga/approved/hiyugo_bust_character_layer.png`, the character layer of Hiyugo's bust. The author: "seems ok, but please be consistent to what I approved." Known difference to fix: his eyes read grey-green there and must be brown, as in the close-up.
+- **Backgrounds:** the author asked for backgrounds that look like real anime backgrounds and stay consistent from scene to scene. Real ones were measured; the numbers and the rules are in `03_anime/PRODUCTION_PROCESS.md`. A second version of the hall, in that range, is waiting for the author's reaction.
 - **Rejected by the author:** the first manga page ("too slop"), and the first backgrounds. A first character sheet and a second, designed set of backgrounds were made and are not approved either. All of it is kept on the desktop only, outside the repository.
 - **Why, and what changes:** `03_anime/PRODUCTION_PROCESS.md`. The work now goes through approval gates, in the order studios use.
 - **The image tools are installed and working** on the desktop (see `PIPELINE_NEW_PC.md`).
