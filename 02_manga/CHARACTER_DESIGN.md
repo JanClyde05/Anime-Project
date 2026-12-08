@@ -26,15 +26,32 @@ The five images are listed in `00_source/REFERENCES.md`. The files themselves ar
 
 "Close to" means the same design language: proportions, eye construction, line weight and shading. Hiyugo is an original character and does not copy any existing one.
 
-## Hiyugo Shigaraki: design spec v0 (proposal)
+## Hiyugo Shigaraki: design spec v0.1
+
+Decided by the author in session 2: the rebirth turns his dark hair white, and he has normal eyes whose colour changes only while he is using his powers. The shapes and colour values below are still proposals.
+
+### The three states
+
+| | Before the Incident | After, at rest | After, while commanding |
+| --- | --- | --- | --- |
+| Hair | Charcoal | White | White, lifting slightly |
+| Eyes | Normal | Normal, the same as before | Dark violet into crimson, glowing |
+| Marks | None | None | Black vein-like marks on the left cheek and neck |
+
+The character sheet has to show all three.
+
+### Details
 
 - **Build.** 15 years old, about 165 cm, slim, roughly 6.5 heads tall.
-- **Hair** (author's spec: grey/white). Messy, medium-short, spiky clumps. One clump falls between the eyes to the bridge of the nose; side locks reach the cheekbones. Base `#E4E7F0`, shadow `#A7AEC6`, deep shadow `#6F7696`, highlight `#FFFFFF`.
-- **Eyes** (author's spec: "slight crimson and dark violet"). Assumed reading: both irises dark violet at the top shading into crimson at the bottom, with a crimson ring around the pupil. Top `#2A1248`, middle `#5B2A9A`, bottom `#D2254A`, low crescent `#FF7A90`, pupil `#1A0A2C`. When he commands, the iris glows and the crimson ring brightens. Alternative reading: one crimson eye and one violet eye. To be confirmed.
+- **Hair shape.** Messy, medium-short, spiky clumps. One clump falls between the eyes to the bridge of the nose; side locks reach the cheekbones. The cut does not change; the rebirth only bleaches it.
+- **Hair before.** Charcoal. Base `#2B2D3A`, shadow `#16171F`, highlight `#565B73`.
+- **Hair after** (author's spec: grey/white). Base `#E4E7F0`, shadow `#A7AEC6`, deep shadow `#6F7696`, highlight `#FFFFFF`.
+- **Normal eyes** (before, and after at rest). Assumed dark brown: top `#2E1B14`, middle `#5C3A26`, bottom `#8F6240`, low crescent `#C39A72`, pupil `#170D09`. Alternative: dark grey (top `#23262E`, bottom `#7B8294`), which leaves him almost colourless at rest so that only his powers carry colour. To be chosen on the character sheet.
+- **Commanding eyes** (author's spec: "slight crimson and dark violet"). Assumed reading: both irises dark violet at the top shading into crimson at the bottom, with a crimson ring around the pupil. Top `#2A1248`, middle `#5B2A9A`, bottom `#D2254A`, low crescent `#FF7A90`, pupil `#1A0A2C`. The iris glows and the crimson ring brightens. Alternative reading: one crimson eye and one violet eye. To be confirmed.
+- **When the eyes change.** The same rule as the marks: the colour comes in while a command is running and fades back to normal when he is calm. Proposal: the amount of crimson shows how hard he is pushing, from violet with a thin crimson ring for a light command to crimson filling the lower iris for a heavy one.
 - **Skin.** Light and cool-neutral. Base `#FBE6D8`, shadow `#E3B9A8`.
 - **Outfit A, researcher.** White lab coat with a high collar and cyan piping (`#29B6FF`, echoing the neon-blue lab) over a black high-neck top. ID tag. A slim earpiece with a blue light on the left ear.
 - **Outfit B, awakened.** The same coat, burned and torn at the right shoulder and hem. Black vein-like marks, like nerve branches or circuit traces, run from the left eye down the cheek and neck. They show while he is commanding and fade when he is calm. His hair lifts slightly.
-- **Before and after (recommended, to be confirmed).** Before the Incident: charcoal hair `#2B2D3A` and plain violet eyes. The rebirth bleaches the hair and adds the crimson. If the author wants white hair from the start, the rebirth changes only the eyes and adds the marks.
 
 ## Dark matter cell
 

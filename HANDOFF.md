@@ -1,6 +1,6 @@
-# Handoff: session 1
+# Handoff
 
-Date: 2026-12-08. Machine: the laptop. Written so a fresh chat on another PC can continue without this conversation.
+Last updated: 2026-12-08, session 2, on the desktop (the RTX 5060 Ti PC). Session 1 was on the laptop earlier the same day. Written so a fresh chat can continue without either conversation.
 
 ## The brief (from the author)
 
@@ -11,7 +11,7 @@ Date: 2026-12-08. Machine: the laptop. Written so a fresh chat on another PC can
 - Character design: same as or close to the anime *Sasaki and Peeps* (references 03 to 05).
 - After a manga panel exists: make an anime of it with Japanese voice lines, sound effects and effects work, using Demon Slayer as the reference for animation quality.
 
-## Done in this session
+## Done in session 1 (laptop)
 
 1. Fetched and archived the original chapter. It is the only chapter of the book (the site reports 1 of 1): Prologue plus pages 1-2 of Chapter 1, 624 words.
    - `00_source/original_chapter1_webnovel.txt` (clean text)
@@ -21,16 +21,23 @@ Date: 2026-12-08. Machine: the laptop. Written so a fresh chat on another PC can
 4. Inspected the laptop's hardware and tools.
 5. Planned the story optimisation, character design, manga page 1, the tooling for the new PC, and the anime stage. See the folder map in `README.md`.
 
+## Done in session 2 (desktop)
+
+1. Cloned the repository to `D:\JCTalosig\Anime`.
+2. Inspected the desktop's hardware and tools. The RTX 5060 Ti is the 16 GB model. See "Hardware verdict".
+3. Recorded the author's answers on hair, eyes and the GPU (see "Decided") and carried them through `02_manga/CHARACTER_DESIGN.md`, `02_manga/PAGE_01_PLAN.md`, `01_story/STORY_PLAN.md`, `03_anime/ANIME_PLAN.md` and `PIPELINE_NEW_PC.md`.
+
 ## Not done
 
 - The optimised story is not written. `01_story/STORY_PLAN.md` is a plan, not the rewrite.
 - No artwork: no character sheet, no manga page, no test renders.
 - Nothing is installed on either PC for image or video generation.
 - No anime work.
+- The five reference images are still only on the laptop.
 
 ## Hardware verdict
 
-Laptop (inspected):
+Laptop (inspected in session 1):
 
 - Intel Core i5-8250U (4 cores / 8 threads), 19.9 GB RAM
 - NVIDIA GeForce MX110 with 2 GB VRAM, plus Intel UHD 620
@@ -39,49 +46,61 @@ Laptop (inspected):
 
 Verdict: fine for writing, scripting, lettering and page assembly. Not usable for local AI image generation at the target quality, and not for video generation at all. The assistant had no image-generation model available in this session, so the only route to artwork here was drawing the page by hand as vector graphics in code (described as route B in `02_manga/PAGE_01_PLAN.md`). That route was being set up when the author decided to move; none of it was written.
 
-Desktop (as described by the author, not inspected):
+Desktop (inspected in session 2):
 
-- Ryzen 7 5700X, NVIDIA RTX 5060 Ti, 16 GB RAM, 512 GB NVMe SSD, 1 TB SATA SSD
+- AMD Ryzen 7 5700X (8 cores / 16 threads), Gigabyte B450M DS3H WIFI board, Windows 11 Pro
+- NVIDIA GeForce RTX 5060 Ti with 16 GB VRAM (`nvidia-smi` reports 16311 MiB), driver 610.88
+- 16 GB RAM as two 8 GB DDR4-3200 modules; two of the board's four slots are free
+- C: 512 GB NVMe SSD, about 228 GiB free. D: 1 TB SATA SSD, about 519 GiB free. The project is on D:.
+- Present: Git 2.55 (a portable copy bundled with another program), Python 3.14, Node. Not found on PATH: ffmpeg, Inkscape.
 
-Verdict: a good fit for local anime image generation. Video generation is feasible with the smaller or quantised models. Two things to know:
+Verdict: a good fit for local anime image generation, with room for composition guides, reference adapters and upscaling. Video generation is feasible with the smaller or quantised models, and the 16 GB card gives it more headroom than the 8 GB version would have. One thing to know:
 
-- The RTX 5060 Ti is sold with 8 GB or 16 GB of VRAM. Which one it is decides how comfortable the video stage will be. Check with `nvidia-smi` first.
-- 16 GB of system RAM is the weak point for video models. It is enough to start.
+- 16 GB of system RAM is the weak point for video models. It is enough to start. Two memory slots are free if an upgrade to 32 GB is wanted later.
 
 Details and the install plan are in `PIPELINE_NEW_PC.md`.
 
 ## Next steps, in order
 
-1. Author answers the open decisions below.
-2. On the new PC: confirm the GPU, then set up the pipeline in `PIPELINE_NEW_PC.md` (each install with the author's go-ahead).
-3. Write the optimised Prologue and Chapter 1, and the story bible, from `01_story/STORY_PLAN.md`.
-4. Hiyugo's character sheet (front, three-quarter, profile, expressions; before and after the rebirth). Author approves before any page art.
-5. Manga page 1: panel art, then lettering, then assembly, following `02_manga/PAGE_01_PLAN.md`. Author approves.
-6. Thumbnails for the rest of Chapter 1.
-7. Anime stage, following `03_anime/ANIME_PLAN.md`.
+1. Author answers the remaining open decisions below. None of them holds up step 2.
+2. Set up the pipeline in `PIPELINE_NEW_PC.md` on the desktop (each install with the author's go-ahead). The GPU is confirmed.
+3. Bring the five reference images to the desktop: attach them to the chat, or copy the laptop's `00_source/references/` folder to the same place here.
+4. Write the optimised Prologue and Chapter 1, and the story bible, from `01_story/STORY_PLAN.md`.
+5. Hiyugo's character sheet (front, three-quarter, profile, expressions) in his three states: before the rebirth, after it at rest, and after it while commanding. Author approves before any page art.
+6. Manga page 1: panel art, then lettering, then assembly, following `02_manga/PAGE_01_PLAN.md`. Author approves.
+7. Thumbnails for the rest of Chapter 1.
+8. Anime stage, following `03_anime/ANIME_PLAN.md`.
+
+## Decided
+
+Answered by the author in session 2:
+
+- **Hair.** The rebirth changes him: dark hair before the Incident, white hair after.
+- **Eyes.** Hiyugo has normal eyes, before and after the rebirth. Their colour changes only while he is using his powers. This replaces the session 1 idea of eyes that are violet and crimson all the time.
+- **GPU.** The RTX 5060 Ti is the 16 GB model, read from the card with `nvidia-smi`.
 
 ## Open decisions for the author
 
-1. **Hair and eyes.** Does Hiyugo have white hair and crimson/violet eyes from the start, or does the rebirth change him (recommended: dark hair and plain violet eyes before, ash-white hair and violet-into-crimson eyes after)?
-2. **Eye reading.** Both eyes dark violet shading into crimson (assumed), or one crimson eye and one violet eye?
-3. **Timeline fix.** Move the vehicle and first contact to 3026 so the "five years of research" fits (recommended), or keep 3030 and shorten the research to one year?
-4. **Reading direction.** Right-to-left like Japanese manga (assumed), or left-to-right?
-5. **Page language.** English dialogue with Japanese sound effects, like the references (assumed)?
-6. **NOX.** Do the cells get a voice and a small visible form as Hiyugo's partner? (Proposal, see the story plan.)
-7. **Names.** The surveyor, the girl, the project and the consortium all carry placeholder names.
-8. **GPU.** Is the RTX 5060 Ti the 8 GB or the 16 GB model?
+1. **Eye colours.** Two values are assumed and can be settled on the character sheet. The normal colour: dark brown (assumed), or dark grey. The colour while commanding: both eyes dark violet shading into crimson (assumed), or one crimson eye and one violet eye.
+2. **Timeline fix.** Move the vehicle and first contact to 3026 so the "five years of research" fits (recommended), or keep 3030 and shorten the research to one year?
+3. **Reading direction.** Right-to-left like Japanese manga (assumed), or left-to-right?
+4. **Page language.** English dialogue with Japanese sound effects, like the references (assumed)?
+5. **NOX.** Do the cells get a voice and a small visible form as Hiyugo's partner? (Proposal, see the story plan.)
+6. **Names.** The surveyor, the girl, the project and the consortium all carry placeholder names.
 
 ## How to resume
 
-On the new PC, clone the repository, open a chat with that folder as the working folder, attach the five reference images again, and say:
+On the desktop, open a chat with `D:\JCTalosig\Anime` as the working folder, attach the five reference images if they are not in `00_source/references/` yet, and say:
 
 > Read HANDOFF.md and continue from "Next steps".
+
+On any other PC, clone the repository first (see below).
 
 ## Moving the project
 
 The project is a git repository on branch `main`, hosted at https://github.com/JanClyde05/Anime-Project (public).
 
-On the new PC:
+On another PC:
 
 ```
 git clone https://github.com/JanClyde05/Anime-Project.git
@@ -92,6 +111,6 @@ Two things are deliberately not in the repository, because it is public and they
 - `00_source/references/`: the five style reference images.
 - `00_source/webnovel_chapter1_raw.html`: the raw web page. The chapter's clean text is in the repository.
 
-Both remain in the project folder on the laptop. If the repository is made private, they can be added: remove their two lines from `.gitignore`, commit and push.
+Both remain in the project folder on the laptop (`D:\Antigravity\Projects\Anime`) and have not been copied to the desktop. If the repository is made private, they can be added: remove their two lines from `.gitignore`, commit and push.
 
 Because the repository is public, the story plan and its outline are visible to anyone.

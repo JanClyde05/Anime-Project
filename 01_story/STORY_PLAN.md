@@ -63,6 +63,7 @@ One rule explains both the disaster and the miracle. It also sets the theme: the
 - **Signal.** Commands travel through his nerves. Pain, panic and dreams can issue commands by accident.
 - **Price.** The more he uses them, the more of his nervous system the cells occupy. The author's word "parasites" becomes the long-running question: who is commanding whom?
 - **Look.** Dark violet light with crimson sparks. Matte black orbs with a bright rim where light bends around them. Formulas appear as glowing notation in place of magic circles.
+- **Tell.** Decided by the author in session 2: his eyes are normal at rest and change colour only while he is using his powers. It follows that his eyes give him away whenever a command runs, accidental ones included, and that at rest only the white hair marks him out.
 - **Naming.** Techniques are written in kanji and read as command words, which suits anime call-outs. Example: 命令式(コマンド)『浮遊(レビテート)』, "Command: Levitate".
 
 ## 6. Timeline (proposal A)
@@ -110,8 +111,10 @@ Canon: Hiyugo, and the unnamed scientist who made first contact. Everything else
 
 - The original subtitle かがくのまほのあんこくぶっしつ is missing one character: 魔法 is まほう. In full: 科学の魔法の暗黒物質 (かがくのまほうのあんこくぶっしつ).
 - Proposed styling: **暗黒物質(ダークマター) ― 科学の魔法 ―**, the kanji read as "Dark Matter", a common light-novel title style. English title unchanged.
-- Hiyugo: katakana 信楽ヒユゴ until the author chooses kanji. Proposal: 信楽 緋由悟 (緋 crimson, 由 reason, 悟 comprehension), which echoes his eyes and his mind.
+- Hiyugo: katakana 信楽ヒユゴ until the author chooses kanji. Proposal: 信楽 緋由悟 (緋 crimson, 由 reason, 悟 comprehension), which echoes his eyes when he commands, and his mind.
 
 ## 10. Decisions needed from the author
 
-See "Open decisions" in `HANDOFF.md`. For the story the important ones are: timeline A or B, whether the rebirth changes his hair and eyes, whether NOX exists, and the placeholder names.
+See "Open decisions" in `HANDOFF.md`. For the story the important ones are: timeline A or B, whether NOX exists, and the placeholder names.
+
+Decided in session 2: the rebirth turns his dark hair white, and his eyes stay normal except while he is using his powers.

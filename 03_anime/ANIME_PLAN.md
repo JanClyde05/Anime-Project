@@ -46,6 +46,8 @@ Line numbers refer to the lettering script in `02_manga/PAGE_01_PLAN.md`.
 | S7 | Awakening | Orbs spiral in, marks spread, eyes open and glow (hero shot) | ズズズ, バチバチ, a low choir or drone | 11, 12 |
 | S8 | Title card | Logo resolves out of orbs | Hit, then silence | 13 |
 
+Hiyugo has charcoal hair and normal eyes in S1 to S4. S7 is where the hair turns white and the eyes change for the first time.
+
 ## Voice notes
 
 - **Hiyugo:** young male, calm and bright, slightly detached. 僕 (boku). Narration is quieter and older-sounding than his on-screen lines.

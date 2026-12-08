@@ -28,13 +28,15 @@ Reading order: P1, P2, P3, P4, P5, P6.
 
 ## Panel direction
 
+Hiyugo has charcoal hair and normal eyes in P1, P2 and P4. The white hair and the changed eyes appear for the first time in P6 (author's decision in session 2; see `CHARACTER_DESIGN.md`).
+
 **P1. The containment hall (establishing shot).** One-point perspective down a dark navy hall, slightly low camera. In the centre a tall glass containment column lit from below, with a swarm of black orbs drifting inside in a double helix. Neon-blue light strips on floor and ceiling run to the vanishing point. Glossy floor with the column's reflection. Floating holo-screens left and right. Four or five scientists as small rim-lit silhouettes at consoles. Foreground right, small and seen from behind: Hiyugo in his lab coat, looking up at the column. Title logo at the top left. Screen label on the column: "DARK MATTER CELL / CONTAINMENT 01 / STATUS: STABLE".
 
 **P2. Hiyugo, close.** Bust shot, three-quarter view, facing left toward the next panel. He looks up at the cells with quiet fascination: wide eyes, relaxed brows, a small smile. Cyan light on the left side of his face, the right side in shadow. Blurred lab lights behind him. Name tag at the bottom.
 
 **P3. The alarm.** Hard cut to red. A rotating beacon, a holographic warning triangle reading "REACTOR 03 / CRITICAL", diagonal hazard stripes. A jagged loudspeaker balloon.
 
-**P4. His eyes.** Extreme close-up of both eyes. Red light on one side, cyan on the other, the orbs reflected in his irises, one bead of sweat. He is still watching.
+**P4. His eyes.** Extreme close-up of both eyes. Red light on one side, cyan on the other, the orbs reflected in his irises, one bead of sweat. He is still watching. These are his normal eyes, which makes this panel the "before" to P6.
 
 **P5. The explosion.** A strip of white-hot light. Radial flash lines, an orange edge, black debris and breaking glass in silhouette. No words, only the sound effect across the whole strip.
 
@@ -102,13 +104,17 @@ Prompt drafts below are untested starting points in tag style, to tune on the ch
 
 - Shared style: `anime coloring, flat color, cel shading, clean lineart, bold black ink shadows, dramatic lighting, manga colored page`
 - Shared negative: `lowres, bad anatomy, bad hands, extra digits, text, watermark, signature, blurry, 3d, photorealistic`
-- Hiyugo: `1boy, solo, teenage boy, white hair, grey hair, short messy hair, hair between eyes, purple eyes, red eyes, gradient eyes, white lab coat, high collar, black turtleneck, earpiece`
-- P1: `science fiction laboratory, huge cylindrical glass containment tank in center, swarm of small black orbs floating inside, purple glow, neon blue lights, dark room, reflective floor, holographic screens, scientists from behind, boy with white hair in lab coat from behind in foreground looking up, wide shot, one-point perspective, from below`
-- P2: Hiyugo tags plus `upper body, three-quarter view, looking up, looking to the side, light smile, blue rim light, dark laboratory background, bokeh`
+- Hiyugo, every state: `1boy, solo, teenage boy, short messy hair, hair between eyes, white lab coat, high collar, black turtleneck, earpiece`
+- Hiyugo before the Incident (P1, P2, P4): the tags above plus `black hair, brown eyes`
+- Hiyugo commanding (P6): the tags above plus `white hair, grey hair, purple eyes, red eyes, gradient eyes`
+- Hiyugo after the rebirth, at rest (later pages): the tags above plus `white hair, grey hair, brown eyes`
+- `brown eyes` follows the assumed normal eye colour. Change it if the author picks another.
+- P1: `science fiction laboratory, huge cylindrical glass containment tank in center, swarm of small black orbs floating inside, purple glow, neon blue lights, dark room, reflective floor, holographic screens, scientists from behind, boy with black hair in lab coat from behind in foreground looking up, wide shot, one-point perspective, from below`
+- P2: Hiyugo (before) tags plus `upper body, three-quarter view, looking up, looking to the side, light smile, blue rim light, dark laboratory background, bokeh`
 - P3: `no humans, red emergency light, rotating warning beacon, holographic warning sign, hazard stripes, dark corridor`
-- P4: Hiyugo tags plus `extreme close-up, eye focus, wide-eyed, reflection in eyes, red light from left, blue light from right, sweat`
+- P4: Hiyugo (before) tags plus `extreme close-up, eye focus, wide-eyed, reflection in eyes, red light from left, blue light from right, sweat`
 - P5: `no humans, explosion, white flash, radial speed lines, orange fire, debris, shattered glass`
-- P6: Hiyugo tags plus `upper body, facing viewer, head down, looking at viewer, glowing eyes, expressionless, torn burnt lab coat, floating hair, black vein markings on cheek and neck, small black orbs swirling, purple lightning, dark purple aura, ruins, rubble, embers, backlighting`
+- P6: Hiyugo (commanding) tags plus `upper body, facing viewer, head down, looking at viewer, glowing eyes, expressionless, torn burnt lab coat, floating hair, black vein markings on cheek and neck, small black orbs swirling, purple lightning, dark purple aura, ruins, rubble, embers, backlighting`
 
 ### Route B (fallback, works on the laptop): the page drawn as vector art in code
 
