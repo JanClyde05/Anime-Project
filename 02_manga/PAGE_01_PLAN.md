@@ -2,7 +2,9 @@
 
 Status: designed, not drawn.
 
-This single page compresses the whole Prologue into a hook. In the finished chapter the Prologue should run about 8 to 12 pages; this page is the proof of style.
+This single page compresses the whole Prologue into a hook. In the finished chapter the Prologue should run about 8 to 12 pages; this page is the proof of style. There, the explosion is the last panel before a page turn and the awakening is the full page after it.
+
+The plan was checked against the rules in `02_manga/MANGA_PATTERNS.md` (section 2). The changes from that check are marked M4, M5 and M12 below.
 
 ## Format
 
@@ -10,6 +12,7 @@ This single page compresses the whole Prologue into a hook. In the finished chap
 - Reads right to left (assumed, to be confirmed).
 - English dialogue with Japanese katakana sound effects, as in the references (assumed, to be confirmed).
 - Narration is Hiyugo in the first person.
+- All lettering stays at least 150 px from the page edge (M12).
 
 ## Layout
 
@@ -76,6 +79,8 @@ If the page gets crowded, cut line 6 first, then line 11.
 | P6 | バチバチ | bachi-bachi | crackling energy |
 | P6 | ズズズ | zuzuzu | the cells creeping in |
 | spare | ゴゴゴゴ | gogogogo | menace |
+
+Sound effects are drawn as part of the art (M4, M5). ズズズ follows the path of the orbs spiralling into him, with the letters tilted inward. バチバチ is drawn in broken, crackling strokes. ドォォォン runs the full width of P5.
 
 ## Fonts
 

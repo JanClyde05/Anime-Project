@@ -52,9 +52,16 @@ Published VRAM figures disagree between sources. Treat this table as a starting 
    Read each model's licence before publishing or selling anything made with it.
 5. **Consistency tools:** a reference adapter and, if needed, a small character model trained only on approved images of Hiyugo; composition guides (line art, depth, pose) to hold the panel layouts.
 6. **Video model** for the anime stage: start with the 5-billion-parameter Wan 2.2 image-to-video model; try FramePack as an alternative.
+   - Its only job is in-betweening between approved key drawings, and every result has to pass the consistency check in `03_anime/ANIMATION_PATTERNS.md`, section 4. The animation is pure 2D, so no 3D software is part of this pipeline.
+   - Candidates named by a search in session 2 and not yet checked against their own documentation: a first-and-last-frame mode for Wan 2.2, ToonComposer (in-betweening for cartoons; reported to need 24 GB and to carry a research-only clause) and Index-AniSora (an anime video model; reported to have no reduced-size build).
 7. **ffmpeg** for encoding and audio. Not on this PC yet.
 8. **Inkscape** for page assembly and lettering (the laptop has 1.4.2; not found on this PC). The fonts are already in the repository.
 9. **Japanese text-to-speech:** VOICEVOX, AivisSpeech or Style-Bert-VITS2. Usage terms and credit rules differ for every voice.
+
+## Already working without any install
+
+- `03_anime/fx/` draws 2D effects with Pillow and NumPy.
+- `03_anime/tools/frame_study.py` reads video frames with PyAV, which the assistant's own Python already has.
 
 ## Order of work on the new PC
 
