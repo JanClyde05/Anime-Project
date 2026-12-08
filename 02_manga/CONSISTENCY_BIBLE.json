@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "project_type": "anime_production_consistency_bible",
+  "source": "Supplied by the author on 2026-12-08. This is the consistency standard for every drawing, background and frame.",
+  "rendering_style": {
+    "medium": "2D Japanese cel-shaded anime",
+    "linework": {
+      "color": "#050608",
+      "weight": "crisp variable ink weight; heavier outer silhouette, finer interior folds and lash ticks",
+      "cleanliness": "sharp vector-like edges with subtle bloom only in high-energy shots"
+    },
+    "shading_method": "hard-edged 2-tone cel shading with selective soft airbrush glow for emissive light"
+  },
+  "reference_mapping": {
+    "turnaround_model_sheet": "image_756e752d.png",
+    "dramatic_lighting_closeup": "image_513687a9.png"
+  },
+  "character_model_sheet": {
+    "character_id": "PROTAGONIST_01",
+    "archetype": "Young male anime protagonist; composed, intense demeanor",
+    "head_and_face_proportions": {
+      "jawline": "sharp tapered V-line with defined chin point",
+      "eyes": "almond-angled, thick upper lash line, minimal lower lash ticks, sharp inner corners",
+      "eyebrows": "straight, medium-thin, angled inward for stern focus",
+      "nose": "small angular bridge shadow; minimal dot/tick nostrils in close-ups",
+      "ears": "medium-set, simplified inner cartilage ink lines",
+      "neck_to_shoulder": "lean athletic build; visible sternocleidomastoid shadow line"
+    },
+    "hair_specification": {
+      "silhouette": "medium-short, jagged spiky crown and nape; asymmetric messy bangs parting slightly over nose bridge",
+      "bangs_behavior": "multi-layered pointed locks reaching brow/upper-eye level with thin stray hairs",
+      "nape_and_crown": "stacked spiky clusters flaring outward at back crown and curving inward at nape",
+      "base_palette": {"core_black": "#0B0D12", "lit_crown_slate": "#4B4F5C", "specular_cel_arc": "#D8DDF0"}
+    },
+    "eye_specification": {
+      "neutral_iris_base": "#8C5E3C",
+      "neutral_iris_midtone": "#B57C4A",
+      "pupil": "#0B0D12",
+      "sclera_neutral": "#F7F8FA",
+      "catchlight_neutral": "single crisp circular white specular dot at upper-left/right depending on key"
+    },
+    "wardrobe": {
+      "outerwear": {
+        "item": "Structured open lab coat / high-lapel jacket",
+        "lit_color": "#F2F6FA",
+        "cel_shadow_color": "#C9D9E8",
+        "details": "notched lapels, crisp shoulder seams, angular sleeve folds"
+      },
+      "innerwear": {
+        "item": "High-collar fitted turtleneck",
+        "base_color": "#0B0D12",
+        "collar_trim_color": "#1C7C8C",
+        "collar_trim_highlight": "#2896A6",
+        "details": "matte-glossy dark fabric with teal band wrapping collar rim and vertical front placket"
+      }
+    },
+    "base_neutral_palette": {
+      "skin_lit": "#EAC0A8", "skin_shadow": "#C89882", "hair_shadow": "#0B0D12", "hair_lit": "#4B4F5C",
+      "coat_lit": "#F2F6FA", "coat_shadow": "#C9D9E8", "turtleneck_base": "#0B0D12", "teal_accent": "#1C7C8C"
+    },
+    "turnaround_angles": [
+      {"angle_id": "left_three_quarter", "order_left_to_right": 1, "yaw_degrees": -45, "pitch_degrees": -10, "key_notes": "Shows left cheek plane, right eye partially occluded by nose bridge, full spiky back crown"},
+      {"angle_id": "left_profile", "order_left_to_right": 2, "yaw_degrees": -90, "pitch_degrees": 0, "key_notes": "Pure side silhouette; nose tip, chin angle, ear, and stacked nape spikes clearly defined"},
+      {"angle_id": "front_three_quarter", "order_left_to_right": 3, "yaw_degrees": -20, "pitch_degrees": -5, "key_notes": "Primary hero angle; full view of both eyes, collar V-opening, and lapel symmetry"},
+      {"angle_id": "right_profile_slight_back", "order_left_to_right": 4, "yaw_degrees": 105, "pitch_degrees": 5, "key_notes": "Three-quarter rear-side profile; emphasizes jawline shadow, ear, and teal collar wrap"}
+    ]
+  },
+  "lighting_correlation": {
+    "description": "Maps the neutral turnaround sheet (image_756e752d.png) to the dual-source dramatic lighting close-up (image_513687a9.png).",
+    "neutral_sheet_baseline": {
+      "light_setup": "Soft top-left key light, neutral ambient fill",
+      "shadow_hue": "warm tan on skin (#C89882), cool ice-blue on white coat (#C9D9E8)",
+      "contrast_ratio": "low-medium"
+    },
+    "dramatic_dual_source_preset": {
+      "light_sources": {
+        "left_rim_light": {"color_core": "#00E5FF", "color_falloff": "#0066FF", "direction_vector": "upper-left-rear", "effect": "Electric cyan glow along left bangs, left brow edge, and left lower sclera rim"},
+        "right_key_light": {"color_core": "#FF0015", "color_skin_hit": "#FFC6B8", "color_accent_highlight": "#FF9E8A", "direction_vector": "upper-right-front", "effect": "Red edge bloom on right bangs; sharp peach-pink cel highlights on right forehead, nose tip diamond, and under-eye triangles"}
+      },
+      "material_color_shifts": {
+        "skin_lit_to_ambient": {"from": "#EAC0A8", "to_ambient_shadow": "#3D4A5E", "to_key_highlight": "#FFC6B8"},
+        "hair_crown_shift": {"from": "#4B4F5C", "to_left_rim": "#0066FF", "to_right_rim": "#E6001A", "to_stray_strand": "#E8EEF7"},
+        "coat_shift": {"from": "#F2F6FA", "to_ambient": "#3B4D6B", "to_left_rim": "#00E5FF", "to_right_rim": "#FF2A1F"},
+        "eye_shift": {"iris_from": "#8C5E3C", "iris_to_upper_reflection": "#E6001A", "iris_to_lower_glow": "#FFE8B3", "pupil_highlight": "4-point white star flare (#FFFFFF) at upper pupil edge", "sclera_shadow": "#4A6280", "sclera_emissive_bounce": "#FFFFFF"}
+      },
+      "angle_correlation_rules": {
+        "left_three_quarter": "Left cheek and outer bangs catch #00E5FF rim; nose bridge and right temple catch #FF9E8A/#FF0015 hit",
+        "left_profile": "Front profile edge outlined in #00E5FF; rear spiky crown catches #FF0015 rim",
+        "front_three_quarter": "Matches image_513687a9.png split: left half cool #3D4A5E/#00E5FF, right forehead and nose bridge lit #FFC6B8/#FF0015",
+        "right_profile_slight_back": "Face profile and lapel lit directly by #FFC6B8/#FF0015; back of spiky hair rimmed in #00E5FF"
+      },
+      "fx_accents": {
+        "teardrop": "stylized metallic-glass tear on lower right cheek (#D9E8F5 with #FFFFFF specular dot)",
+        "bloom": "additive Gaussian glow around #00E5FF, #FF0015, and eye star flares"
+      }
+    }
+  },
+  "background_and_environment_system": {
+    "model_sheet_background_standard": {
+      "canvas_color": "#F4F1EC",
+      "texture": "flat matte paper tone, zero gradients, zero cast ground shadows",
+      "layout": "horizontal multi-angle lineup with uniform eye-level alignment across views",
+      "purpose": "Preserves exact hue accuracy for AI color sampling and silhouette extraction"
+    },
+    "environmental_color_palettes": [
+      {"palette_id": "ENV_01_CLINICAL_DAYLIGHT_LAB", "matches_reference": "image_756e752d.png", "mood": "clean, sterile, analytical", "sky_or_ceiling": "#E9EFF5", "midground_walls": "#CFD9E3", "structural_shadows": "#8E9EB2", "dark_accents": "#242D3B", "environment_accent": "#1C7C8C", "character_shadow_tint": "#C9D9E8"},
+      {"palette_id": "ENV_02_DUAL_NEON_CRISIS", "matches_reference": "image_513687a9.png", "mood": "high-tension, confrontation, climax", "void_background": "#07090F", "midground_haze": "#1D2638", "cool_source_glow": "#00E5FF", "cool_bounce_fill": "#0D3B7A", "warm_source_glow": "#FF0015", "warm_bounce_fill": "#6E111B", "character_ambient_tint": "#3D4A5E"},
+      {"palette_id": "ENV_03_OVERCAST_TWILIGHT_EXTERIOR", "mood": "melancholic, transitional", "sky_gradient_top": "#232B42", "sky_gradient_horizon": "#C77B6F", "architecture_midtone": "#3A445C", "architecture_shadow": "#181E2E", "character_ambient_tint": "#525D75"}
+    ],
+    "animation_consistency_rules": {
+      "value_separation": "Keep background contrast 25% lower than character foreground; avoid pure #050608 ink outlines in distant backgrounds",
+      "shadow_hue_lock": "All character ambient shadows must adopt the active environment's shadow tint (e.g., #3D4A5E in ENV_02, #C9D9E8 in ENV_01)",
+      "light_vector_lock": "Background practical light sources must align with character rim/key vectors (e.g., cyan left / red right in ENV_02)",
+      "ai_prompt_directives": {
+        "positive": "2D cel-shaded anime frame, crisp black ink character lines, flat cel shadows matching environment tint, consistent spiky black hair with slate crown and white-teal lab coat",
+        "negative": "3D render, painterly soft gradients on character skin, changing hair color, inconsistent collar trim, mismatched light direction"
+      }
+    }
+  }
+}
