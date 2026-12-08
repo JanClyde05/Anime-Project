@@ -11,6 +11,21 @@ Last updated: 2026-12-08, session 2, on the desktop (the RTX 5060 Ti PC). Sessio
 - **Why, and what changes:** `03_anime/PRODUCTION_PROCESS.md`. The work now goes through approval gates, in the order studios use.
 - **The image tools are installed and working** on the desktop (see `PIPELINE_NEW_PC.md`).
 
+## Latest state (end of the session 2 chat)
+
+- **The author's expectation:** "a super great video, with lots of cool animations and effects." The current film does not meet it.
+- **What exists:** `03_anime/prologue/build_prologue.py` builds a 30.5 second Prologue of 8 cuts to `03_anime/prologue/output/prologue.mp4` (on the desktop only). It is limited animation: held drawings with light, camera moves and drawn effects. No character moves, blinks or speaks. No sound; the author said to leave sound for later.
+- **The author's consistency bible:** `02_manga/CONSISTENCY_BIBLE.json`. It fixes the character (face, hair, eyes, wardrobe, colours), four turnaround angles, the lighting presets and three environment palettes. Everything must follow it.
+- **Known faults in the film:** the close-up of Hiyugo is framed too tight and his hair has blue highlights (the bible says black with a slate crown); the alarm cut is too mild; the awakening uses an unapproved drawing and the old, too-dark ruin background.
+- **What a great video needs, in order:**
+  1. A character sheet redrawn to the bible, with guide lines ruled across the four angles.
+  2. A character model trained on that sheet, so new drawings of Hiyugo stay on-model.
+  3. Real movement: several approved key drawings per cut, with in-betweens between them. A video model for in-betweening is not installed yet.
+  4. The effects of FX test 01 (`03_anime/fx/`) built into the cuts: the command effect, impact frames, focus lines, screen shake.
+  5. Backgrounds repainted to the bible's palettes and measured against the numbers in `03_anime/PRODUCTION_PROCESS.md`.
+  6. Shorter shots: the reference trailers cut about once a second.
+- **Start a new chat for this.** The session 2 chat ran out of working room.
+
 ## The brief (from the author)
 
 - Bring *Dark Matter: The Magic of Science* to life, starting from the one chapter still online.
