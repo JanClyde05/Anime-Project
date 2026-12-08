@@ -86,6 +86,16 @@ def cells_layer(size, items, scale=2):
     return layer.resize(size, Image.LANCZOS)
 
 
+def dual_neon(picture):
+    """ENV_02 of the consistency bible: a dark room, cyan light from the left and red from the right, as in the approved close-up."""
+    base = np.asarray(ImageChops.multiply(picture, Image.new("RGB", picture.size, (70, 84, 118))), dtype=np.float32)
+    xs = np.linspace(0, 1, picture.width, dtype=np.float32)[None, :, None]
+    cyan = (np.clip((0.6 - xs) / 0.6, 0, 1) ** 1.6) * np.array([0, 229, 255], dtype=np.float32) * 0.45
+    red = (np.clip((xs - 0.4) / 0.6, 0, 1) ** 1.6) * np.array([255, 0, 21], dtype=np.float32) * 0.50
+    lit = 255 - (255 - base) * (1 - cyan / 255) * (1 - red / 255)
+    return Image.fromarray(np.clip(lit, 0, 255).astype(np.uint8))
+
+
 # ------------------------------------------------------------------------------- cuts
 
 def hall_with_hiyugo():
@@ -128,8 +138,9 @@ def cut_bust(frames_count=96):
     room = Image.open(BACKGROUNDS / "s1_wide_v2.png").convert("RGB").resize((1344, 768), Image.LANCZOS)
     back = cel_tools.out_of_focus(room.crop((760, 250, 1344, 579)).resize((W, H), Image.LANCZOS), 5)
     back = cel_tools.shade(back, (40, 60, 110), edges=0.45, bottom=0.25)
-    figure = brown_eyes(Image.open(APPROVED / "hiyugo_bust_character_layer.png"))
-    figure = cel_tools.rim_light(cel_tools.tint(figure, (215, 224, 240), 0.45), CYAN, (-5, -2), strength=0.8, softness=2.5)
+    bible_bust = ROOT / "03_anime" / "prologue" / "cels" / "hiyugo_bust_bible.png"       # drawn to 02_manga/CONSISTENCY_BIBLE.json
+    figure = Image.open(bible_bust).convert("RGBA") if bible_bust.exists() else brown_eyes(Image.open(APPROVED / "hiyugo_bust_character_layer.png"))
+    figure = cel_tools.tint(figure, (201, 217, 232), 0.30)                                # ENV_01: shadows take the lab's ice-blue
     cel_tools.place(back, figure, center=(610, 330), scale=0.62)
     states = [back, back.point(lambda value: int(min(255, value * 1.04)))]
     frames = []
@@ -142,7 +153,7 @@ def cut_bust(frames_count=96):
 def cut_alarm(frames_count=60):
     """C007. The same hall and the same painting, under the alarm. Shake on the cut; the warning blinks on sixes."""
     base = hall_with_hiyugo().crop((0, 6, 1344, 762)).resize((W, H), Image.LANCZOS)
-    red = ImageChops.multiply(base, Image.new("RGB", base.size, (255, 96, 90))).point(lambda value: int(value * 0.82))
+    red = dual_neon(base)
     warning = red.copy()
     pen = ImageDraw.Draw(warning)
     pen.line([(250, 150), (350, 320), (150, 320), (250, 150)], fill=(255, 236, 236), width=10, joint="curve")
