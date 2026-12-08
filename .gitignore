@@ -28,3 +28,11 @@ models/
 # (the GitHub repository is public). See 00_source/REFERENCES.md.
 00_source/references/
 00_source/webnovel_chapter1_raw.html
+
+# Image generation software, its Python environment and downloaded models
+_tools/
+
+# Unapproved drafts: generated art the author has not approved is not published
+02_manga/page_01/
+02_manga/character_sheets/
+03_anime/sets/containment_hall/

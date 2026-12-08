@@ -1,0 +1,17 @@
+{
+  "approved_by_author": "2026-12-08",
+  "what_it_is": "Hiyugo before the Incident, extreme close-up of the eyes. The author's standard for character drawing.",
+  "model": "animagine-xl-4.0-opt.safetensors",
+  "licence": "CreativeML Open RAIL++-M",
+  "prompt": "1boy, solo, male focus, original, safe, teenage boy, slim, short hair, messy hair, spiked hair, hair between eyes, black hair, brown eyes, close-up, eye focus, straight-on, looking at viewer, wide-eyed, sweatdrop, serious, red light, blue light, two-tone lighting, reflection, dark background, dark, dramatic lighting, high contrast, anime screenshot, anime coloring, masterpiece, high score, great score, absurdres",
+  "negative": "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, mature male, old, facial hair, muscular, long hair, 3d, realistic, sketch",
+  "size": [
+    1344,
+    768
+  ],
+  "seed": 1400,
+  "index_in_batch_of_4": 2,
+  "sampler": "euler_ancestral",
+  "steps": 28,
+  "cfg": 5.0
+}

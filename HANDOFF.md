@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-08, session 2, on the desktop (the RTX 5060 Ti PC). Session 1 was on the laptop earlier the same day. Written so a fresh chat can continue without either conversation.
 
+## Where things stand
+
+- **Approved by the author: one picture.** `02_manga/approved/hiyugo_eyes_close_up.png`, the close-up of Hiyugo's eyes. It is the standard for how the character is drawn.
+- **Rejected by the author:** the first manga page ("too slop"), and the first backgrounds. A first character sheet and a second, designed set of backgrounds were made and are not approved either. All of it is kept on the desktop only, outside the repository.
+- **Why, and what changes:** `03_anime/PRODUCTION_PROCESS.md`. The work now goes through approval gates, in the order studios use.
+- **The image tools are installed and working** on the desktop (see `PIPELINE_NEW_PC.md`).
+
 ## The brief (from the author)
 
 - Bring *Dark Matter: The Magic of Science* to life, starting from the one chapter still online.
@@ -31,6 +38,10 @@ Last updated: 2026-12-08, session 2, on the desktop (the RTX 5060 Ti PC). Sessio
 6. Studied how the manga pages are built: Yuki Tabata's own lessons, two publishers' courses and the two reference pages. Result: `02_manga/MANGA_PATTERNS.md`, including a check of the page 1 plan.
 7. Designed this story's own effect, the command, and made a first test of it: `03_anime/fx_tests/fx_test_01_command_ignition.webp`, built by `03_anime/fx/`.
 8. Recorded two more decisions from the author: pure 2D animation, and consistency (see "Decided").
+9. Installed the image tools in `_tools/` inside the project: ComfyUI, PyTorch for the graphics card, the Animagine XL 4.0 model and a ControlNet model. One picture takes about 11 seconds.
+10. Made a first character sheet, key art and manga page 1. The author approved one picture, the eyes close-up, and rejected the page.
+11. Researched how studios plan, keep characters on-model and paint backgrounds, including the author's reference, Makoto Shinkai's films: `03_anime/PRODUCTION_PROCESS.md`. Measured twelve quiet acting clips as well.
+12. Wrote the containment hall down as one set design (`03_anime/sets/containment_hall.py`) so that every shot's background is drawn from the same place, and tools for character layers (`03_anime/tools/cel.py`).
 
 ## Not done
 
@@ -66,14 +77,14 @@ Details and the install plan are in `PIPELINE_NEW_PC.md`.
 
 ## Next steps, in order
 
-1. Author answers the remaining open decisions below. None of them holds up step 2.
-2. Set up the pipeline in `PIPELINE_NEW_PC.md` on the desktop (each install with the author's go-ahead). The GPU is confirmed.
-3. Write the optimised Prologue and Chapter 1, and the story bible, from `01_story/STORY_PLAN.md`.
-4. Hiyugo's character sheet (front, three-quarter, profile, expressions) in his three states: before the rebirth, after it at rest, and after it while commanding. Author approves before any page art. The colour model is fixed at the same time.
-5. Manga page 1: panel art, then lettering, then assembly, following `02_manga/PAGE_01_PLAN.md` and the rules in `02_manga/MANGA_PATTERNS.md`. Author approves.
-6. Thumbnails for the rest of Chapter 1.
-7. FX test 02: the command effect with Hiyugo in the shot, from the approved sheet.
-8. Anime stage, following `03_anime/ANIME_PLAN.md` and the rules in `03_anime/ANIMATION_PATTERNS.md`.
+Each step needs the author's approval before the next starts. Details in `03_anime/PRODUCTION_PROCESS.md`.
+
+1. Character model sheet, multi-angle, to the standard of the approved close-up. A candidate is in `_work/drafts/hiyugo_turnaround_candidate.png` on the desktop, waiting for the author's answer.
+2. Train a character model on the approved sheet, so every drawing of Hiyugo comes from one source.
+3. Background art direction: one hero background of the containment hall, lit by the rules taken from Makoto Shinkai's films. Then the art boards.
+4. Storyboard and page thumbnails for page 1.
+5. Final panels, lettering, then the animated cut.
+6. The optimised Prologue and Chapter 1 text, from `01_story/STORY_PLAN.md`, can be written at any point.
 
 ## Decided
 
@@ -85,6 +96,9 @@ Answered by the author in session 2:
 - **Pure 2D.** The animation is pure 2D. Nothing 3D-rendered appears in the picture, and it must never look like low-budget CG.
 - **Consistency.** The animation has to stay consistent. The rules that enforce this are in `03_anime/ANIMATION_PATTERNS.md`, section 4.
 - **Method.** Research, find the patterns, apply them, and make our own rather than a copy.
+- **Quality bar.** No "AI slop": watchers notice inconsistency. The character, the backgrounds and every element must stay consistent, made the way real animators plan and work.
+- **Background reference.** Makoto Shinkai's films (Your Name, Weathering with You).
+- **Delegated.** The author asked the assistant to decide what is best on the open points. Used so far: the tools were installed, the timeline fix A was adopted, and the page reads right to left with English dialogue and Japanese sound effects.
 
 ## Open decisions for the author
 

@@ -24,6 +24,10 @@ Stage 1 is planned and the style research is done. No story rewrite and no chara
 | `02_manga/_fonts/` | Lettering fonts (SIL Open Font License, licence files included) |
 | `03_anime/ANIME_PLAN.md` | Stage 2 plan: scope, pipeline, shot list for the Prologue |
 | `03_anime/ANIMATION_PATTERNS.md` | How Demon Slayer is animated (staff interviews and frame-by-frame measurements), the rules taken from it, the house rules (pure 2D, consistency) and this story's own effect |
+| `03_anime/PRODUCTION_PROCESS.md` | How studios plan and stay consistent, what went wrong in the first attempt, and the approval gates |
+| `02_manga/approved/` | Pictures the author has approved. They set the standard. |
+| `03_anime/sets/` | Locations written down as one design each, so every shot agrees |
+| `tools/comfy.py` | Drives the local image generator |
 | `03_anime/fx/` | Drawn-look 2D effects in Python, and the script for FX test 01 |
 | `03_anime/fx_tests/` | Rendered effects tests |
 | `03_anime/tools/frame_study.py` | Measures a clip frame by frame: for research and for checking our own shots |

@@ -1,6 +1,6 @@
 # Production pipeline for the RTX 5060 Ti PC
 
-Status: plan only. Nothing is installed for image or video generation. The hardware was inspected on 2026-12-08 (session 2). Tool and model names are candidates as of 2026-12-08; confirm each against its current documentation at install time, and ask the author before every download.
+Status: the image tools are installed and working (see "Installed"). Video and voice tools are not. The hardware was inspected on 2026-12-08 (session 2). Tool and model names are candidates as of 2026-12-08; confirm each against its current documentation at install time, and ask the author before every download.
 
 ## The machine
 
@@ -17,6 +17,22 @@ Inspected on the PC itself in session 2:
 | Tools on PATH | Git 2.55 (a portable copy bundled with another program), Python 3.14, Node. Not found: ffmpeg, Inkscape. |
 
 The RTX 5060 Ti is sold with 8 GB or 16 GB of VRAM. This one is the 16 GB version, which is the comfortable case for the video stage.
+
+## Installed (session 2)
+
+Everything is inside the project, in `_tools/` (ignored by git). Nothing was installed system-wide.
+
+| Part | Version | Where |
+| --- | --- | --- |
+| ComfyUI | 0.47.0 | `_tools/ComfyUI/` |
+| Python environment | Python 3.14.6, PyTorch 2.14.1 with CUDA 13.0 | `_tools/comfy-venv/` |
+| Image model | Animagine XL 4.0 Opt, 6.9 GB, licence CreativeML Open RAIL++-M | `_tools/ComfyUI/models/checkpoints/` |
+| ControlNet | xinsir ControlNet Union SDXL (promax), 2.5 GB, Apache 2.0 | `_tools/ComfyUI/models/controlnet/` |
+
+- Start, use and stop it from Python with `tools/comfy.py`. It is not left running.
+- Measured: 11 seconds for an 832 x 1216 picture, about 30 seconds for an enlargement to 2016 x 1152.
+- **Windows Smart App Control is on** on this PC and blocks program files it does not know. Two effects: the newest PyAV was blocked, so version 18.0.0 is installed instead, and ComfyUI's optional memory helper (comfy-aimdo) does not load. ComfyUI runs without it. Expect the same check on anything else installed here.
+- pip must be pointed at the CUDA index alone (`--index-url https://download.pytorch.org/whl/cu130`), or it installs a CPU-only PyTorch.
 
 ## What fits on the 16 GB card
 
